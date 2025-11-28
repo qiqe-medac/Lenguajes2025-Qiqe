@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ejemplos placehold.co</title>
+  <style>
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; padding: 20px; line-height: 1.5; }
+    h1 { font-size: 1.6rem; margin-bottom: 0.25rem; }
+    .row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+    .card { border: 1px solid #e6e6e6; padding: 12px; border-radius: 8px; width: 320px; box-shadow: 0 2px 6px rgba(0,0,0,0.03); }
+    .card img { display:block; max-width:100%; height:auto; border-radius:6px; }
+    .bg-box { width:320px; height:180px; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; border-radius:6px; }
+    pre { background:#f6f8fa; padding:10px; border-radius:6px; overflow:auto; font-size:0.9rem; }
+    small { color:#666; }
+  </style>
+</head>
+<body>
+
+  <h1>Ejemplos con <a href="https://placehold.co" target="_blank" rel="noopener">placehold.co</a></h1>
+  <p>Ejemplos rápidos: tamaño, color, formato, retina y uso como fondo CSS.</p>
+
+  <section class="row">
+    <!-- 1. Imagen básica (SVG por defecto) -->
+    <div class="card">
+      <h2 style="font-size:1rem;margin:0 0 8px 0;">1. Imagen básica (SVG por defecto)</h2>
+      <!-- URL: https://placehold.co/600x400 -->
+      <img src="https://placehold.co/600x400" alt="Placeholder 600x400 (SVG por defecto)">
+      <p><small>URL: <code>https://placehold.co/600x400</code></small></p>
+    </div>
+
+    <!-- 2. PNG con colores de fondo y texto -->
+    <div class="card">
+      <h2 style="font-size:1rem;margin:0 0 8px 0;">2. PNG con colores</h2>
+      <!-- URL: https://placehold.co/600x400/0a74da/ffffff/png -->
+      <img src="https://placehold.co/600x400/0a74da/ffffff/png" alt="Placeholder 600x400 azul con texto blanco (PNG)">
+      <p><small>URL: <code>https://placehold.co/600x400/0a74da/ffffff/png</code></small></p>
+    </div>
+
+    <!-- 3. Imagen retina @2x con srcset -->
+    <div class="card">
+      <h2 style="font-size:1rem;margin:0 0 8px 0;">3. Retina (srcset)</h2>
+      <!-- `@2x` produce una imagen de doble resolución (solo en PNG/JPEG/GIF/WebP/AVIF) -->
+      <img
+        src="https://placehold.co/400x250.png"
+        srcset="https://placehold.co/400x250.png 1x, https://placehold.co/800x500@2x.png 2x"
+        alt="Placeholder 400x250 con srcset @2x">
+      <p><small>srcset con <code>@2x</code> para pantallas retina.</small></p>
+    </div>
+  </section>
+
+  <section class="row">
+    <!-- 4. Usar picture para servir WebP/PNG -->
+    <div class="card" style="width:660px;">
+      <h2 style="font-size:1rem;margin:0 0 8px 0;">4. &lt;picture&gt; para formatos modernos (WebP/PNG)</h2>
+      <picture>
+        <!-- WebP si el navegador lo soporta -->
+        <source type="image/webp" srcset="https://placehold.co/600x300.webp">
+        <!-- Fallback PNG -->
+        <img src="https://placehold.co/600x300.png" alt="Placeholder 600x300 (webp/PNG)">
+      </picture>
+      <p><small>Ejemplo usando WebP con fallback a PNG.</small></p>
+    </div>
+  </section>
+
+  <section>
+    <!-- 5. Usar imagen como background en CSS -->
+    <h2 style="font-size:1rem;margin:8px 0;">5. Como background CSS</h2>
+    <div class="bg-box" style="background-image: url('https://placehold.co/320x180/ff6b6b/ffffff.png'); background-size:cover;">
+      BG: 320×180
+    </div>
+    <p><small>URL de fondo: <code>https://placehold.co/320x180/ff6b6b/ffffff.png</code></small></p>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2 style="font-size:1rem;margin:8px 0;">Notas rápidas</h2>
+    <ul>
+      <li>Formato por defecto: <strong>SVG</strong> si no se especifica extensión. Puedes pedir PNG, JPEG, GIF, WebP o AVIF añadiendo la extensión o el segmento de formato en la URL. :contentReference[oaicite:1]{index=1}</li>
+      <li>Especificar colores: <code>/WIDTHxHEIGHT/BACKHEX/TEXTHEX/FORMAT</code>, p.ej. <code>/600x400/000000/FFFFFF/png</code>. :contentReference[oaicite:2]{index=2}</li>
+      <li>Retina: añade <code>@2x</code> o <code>@3x</code> al tamaño (solo para PNG/JPEG/GIF/WebP/AVIF). :contentReference[oaicite:3]{index=3}</li>
+      <li>Tamaños límites: mínimo 10×10 px y máximo 4000×4000 px. :contentReference[oaicite:4]{index=4}</li>
+    </ul>
+  </section>
+
+</body>
+</html>

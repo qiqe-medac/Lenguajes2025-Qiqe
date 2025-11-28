@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Tablero (table + CSS)</title>
+<style>
+
+  table.chess {
+    border-collapse: collapse;
+    width: 400px;
+    height: 400px; /* o el tamaño que quieras del tablero */
+  }
+
+  table.chess td {
+    
+    width: 12.5%;          /* 100% / 8 columnas */
+    background: #eeeed2;
+  }
+
+  table.chess td:nth-child(even) {
+    background: #769656;
+  }
+
+</style>
+</head>
+<body>
+  <table class="chess">
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+  </table>
+</body>
+</html>

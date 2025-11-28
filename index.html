@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Presupuestos Tetris</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>Presupuestos Tetris</h1>
+
+  <div id="piezasContainer" class="piezas"></div>
+
+  <div class="contenedor">
+    <div class="info">
+      <h3>Información</h3>
+      <ul id="infoLista"></ul>
+      <button onclick="cargarPrecios()">Actualizar Precios</button>
+    </div>
+
+    <div class="presupuesto">
+      <h3>Presupuesto</h3>
+      <table>
+        <thead>
+          <tr><th>Pieza</th><th>Cantidad</th><th>Total</th></tr>
+        </thead>
+        <tbody id="tablaPresupuesto"></tbody>
+        <tfoot>
+          <tr><td colspan="2">Total Bruto</td><td id="totalBruto">€0.00</td></tr>
+          <tr><td colspan="2">Total con margen (<span id="margenVal">50</span>%)</td><td id="totalMargen">€0.00</td></tr>
+          <tr><td colspan="2">Total con IVA (<span id="ivaVal">21</span>%)</td><td id="totalIVA">€0.00</td></tr>
+        </tfoot>
+      </table>
+      <button onclick="borrarPresupuesto()">Borrar Presupuesto</button>
+      Margen Comercial (%) <input type="number" id="margen" value="50" onchange="actualizarTotales()">
+      IVA (%) <input type="number" id="iva" value="21" onchange="actualizarTotales()">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
